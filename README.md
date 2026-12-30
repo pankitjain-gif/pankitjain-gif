@@ -1,4 +1,4 @@
-\# Hi, I'm Pankit Jain 👋
+\# Pankit Jain
 
 
 
@@ -6,49 +6,81 @@
 
 
 
-I'm a Computer Science undergraduate at GLA University, interested in building practical software applications and understanding the engineering behind them.
+I'm a Computer Science undergraduate at GLA University with an interest in software engineering, backend development, and AI-powered applications.
 
 
 
-\### 🎯 Areas of Interest
+I enjoy exploring how applications are designed, developed, and connected through APIs, databases, and modern technologies.
+
+
+
+\---
+
+
+
+\### Areas of Interest
 
 \- Full-Stack Web Development
 
-\- Backend Engineering and REST APIs
+\- Backend Engineering
 
-\- Artificial Intelligence and LLM-powered Applications
+\- REST API Development
+
+\- AI and LLM-Powered Applications
 
 \- Data Structures and Algorithms
 
 
 
-\### 💻 Technologies
-
-\- \*\*Languages:\*\* Java, Python, JavaScript, C, SQL
-
-\- \*\*Frontend:\*\* HTML, CSS, React
-
-\- \*\*Backend:\*\* Node.js, Express.js
-
-\- \*\*Databases:\*\* PostgreSQL, MongoDB
-
-\- \*\*Tools:\*\* Git, GitHub, Linux, Postman
+\### Technology Stack
 
 
 
-\### 🌱 Currently Learning
+\*\*Languages:\*\* Java, Python, JavaScript, C, SQL
 
-\- Building full-stack applications
 
-\- API development and database integration
+
+\*\*Frontend:\*\* HTML, CSS, React
+
+
+
+\*\*Backend:\*\* Node.js, Express.js, REST APIs
+
+
+
+\*\*Databases:\*\* PostgreSQL, MongoDB
+
+
+
+\*\*Tools:\*\* Git, GitHub, Linux, Postman
+
+
+
+\### Currently Exploring
+
+\- Full-stack application development
+
+\- Database design and API integration
 
 \- Retrieval-Augmented Generation (RAG)
 
-\- AI-powered search and document processing
+\- Semantic Search and AI-powered document processing
 
 
 
-\### 🔗 Connect
+\### Featured Work
+
+\- \*\*LegalLens:\*\* Exploring an AI-powered legal research assistant.
+
+\- \*\*CivicLens:\*\* Academic major project focused on urban waste and road damage detection with route optimization.
+
+
+
+\---
+
+
+
+\### Connect
 
 \- \[LeetCode](https://leetcode.com/u/Pankit\_Jain/)
 
